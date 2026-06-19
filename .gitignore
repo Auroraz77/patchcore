@@ -1,0 +1,24 @@
+# ===== 数据集（体积大，不进版本库） =====
+data/
+
+# ===== 实验产物（不进版本库） =====
+results/
+# 模型权重 / Memory Bank（万一散落在别处也兜住）
+*.pt
+*.pth
+*.ckpt
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== IDE / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
